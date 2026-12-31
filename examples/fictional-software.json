@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "profile_label": "Fictional software QA",
+  "background": {
+    "industries": [
+      "Software"
+    ],
+    "education": [],
+    "experience": [],
+    "skills": [
+      {
+        "id": "automation",
+        "name": "Test automation",
+        "level": null,
+        "evidence_status": "unknown",
+        "evidence_ids": []
+      }
+    ],
+    "career_stage": "early-career"
+  },
+  "targets": {
+    "industries": [
+      "Technology"
+    ],
+    "roles": [
+      "QA Analyst",
+      "Test Engineer"
+    ],
+    "employers": [],
+    "locations": [],
+    "employment_types": [],
+    "work_arrangements": [
+      "hybrid"
+    ],
+    "seniority": [],
+    "excluded_roles": [],
+    "excluded_industries": []
+  },
+  "preferences": {
+    "salary": {
+      "currency": "EUR",
+      "period": "annual",
+      "basis": "gross",
+      "min": 30000,
+      "max": 45000,
+      "minimum_is_hard": true
+    },
+    "commute_max_minutes": null,
+    "travel": null,
+    "schedule": null,
+    "employer_types": [],
+    "languages": [],
+    "custom": [
+      {
+        "id": "custom_travel",
+        "label": "Business trips",
+        "value": "No regular overnight trips",
+        "importance": "required"
+      }
+    ]
+  },
+  "learning": {
+    "weekly_hours": 0,
+    "budget": null,
+    "budget_currency": null,
+    "horizon": null,
+    "preferred_languages": []
+  },
+  "scoring": {
+    "fit_weights": {
+      "domain_experience": 20,
+      "role_responsibilities": 30,
+      "technical_skills": 40,
+      "education_credentials": 0,
+      "transferable_skills": 15
+    },
+    "preference_weights": {
+      "compensation": 20,
+      "career_growth": 25,
+      "role_interest": 20,
+      "work_life": 15,
+      "employer": 10,
+      "location": 10
+    }
+  },
+  "enabled_modules": [
+    "career-job-search",
+    "career-job-matching",
+    "career-company-research",
+    "career-skill-gap",
+    "career-cv-interview"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "profile_label": "Fictional manufacturing process",
+  "background": {
+    "industries": [
+      "Manufacturing"
+    ],
+    "education": [],
+    "experience": [],
+    "skills": [],
+    "career_stage": "experienced"
+  },
+  "targets": {
+    "industries": [
+      "Industrial operations"
+    ],
+    "roles": [
+      "Process Improvement Specialist"
+    ],
+    "employers": [],
+    "locations": [
+      "Example City B"
+    ],
+    "employment_types": [],
+    "work_arrangements": [],
+    "seniority": [],
+    "excluded_roles": [],
+    "excluded_industries": []
+  },
+  "preferences": {
+    "salary": {
+      "currency": "USD",
+      "period": "hourly",
+      "basis": "gross",
+      "min": 25,
+      "max": 35,
+      "minimum_is_hard": false
+    },
+    "commute_max_minutes": null,
+    "travel": null,
+    "schedule": null,
+    "employer_types": [
+      "Small business",
+      "Multinational"
+    ],
+    "languages": [],
+    "custom": [
+      {
+        "id": "custom_shift",
+        "label": "Night shifts",
+        "value": "Regular night shift",
+        "importance": "exclude"
+      }
+    ]
+  },
+  "learning": {
+    "weekly_hours": 3,
+    "budget": null,
+    "budget_currency": null,
+    "horizon": null,
+    "preferred_languages": []
+  },
+  "scoring": {
+    "fit_weights": {
+      "domain_experience": 20,
+      "role_responsibilities": 30,
+      "technical_skills": 25,
+      "education_credentials": 10,
+      "transferable_skills": 15
+    },
+    "preference_weights": {
+      "compensation": 20,
+      "career_growth": 25,
+      "role_interest": 20,
+      "work_life": 15,
+      "employer": 10,
+      "location": 10
+    }
+  },
+  "enabled_modules": [
+    "career-job-search",
+    "career-job-matching",
+    "career-company-research",
+    "career-skill-gap",
+    "career-cv-interview",
+    "career-roadmap"
+  ]
+}

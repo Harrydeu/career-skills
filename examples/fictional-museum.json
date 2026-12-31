@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "profile_label": "Fictional museum education",
+  "background": {
+    "industries": [
+      "Arts and culture"
+    ],
+    "education": [],
+    "experience": [
+      {
+        "id": "P1",
+        "description": "Fictional community workshop project",
+        "evidence_status": "user_confirmed"
+      }
+    ],
+    "skills": [
+      {
+        "id": "facilitation",
+        "name": "Workshop facilitation",
+        "level": "L2",
+        "evidence_status": "self_assessed",
+        "evidence_ids": [
+          "P1"
+        ]
+      }
+    ],
+    "career_stage": "career-transition"
+  },
+  "targets": {
+    "industries": [
+      "Museum services"
+    ],
+    "roles": [
+      "Museum Education Coordinator"
+    ],
+    "employers": [],
+    "locations": [
+      "Example City A"
+    ],
+    "employment_types": [],
+    "work_arrangements": [],
+    "seniority": [],
+    "excluded_roles": [],
+    "excluded_industries": []
+  },
+  "preferences": {
+    "salary": {
+      "currency": null,
+      "period": null,
+      "basis": null,
+      "min": null,
+      "max": null,
+      "minimum_is_hard": false
+    },
+    "commute_max_minutes": null,
+    "travel": null,
+    "schedule": null,
+    "employer_types": [],
+    "languages": [],
+    "custom": [
+      {
+        "id": "custom_weekends",
+        "label": "Weekend availability",
+        "value": "Prefer predictable weekends",
+        "importance": "preferred"
+      }
+    ]
+  },
+  "learning": {
+    "weekly_hours": 4,
+    "budget": null,
+    "budget_currency": null,
+    "horizon": null,
+    "preferred_languages": []
+  },
+  "scoring": {
+    "fit_weights": {
+      "domain_experience": 20,
+      "role_responsibilities": 30,
+      "technical_skills": 25,
+      "education_credentials": 10,
+      "transferable_skills": 15
+    },
+    "preference_weights": {
+      "compensation": 20,
+      "career_growth": 25,
+      "role_interest": 20,
+      "work_life": 15,
+      "employer": 10,
+      "location": 10,
+      "custom_weekends": 15
+    }
+  },
+  "enabled_modules": [
+    "career-job-search",
+    "career-job-matching",
+    "career-company-research",
+    "career-skill-gap",
+    "career-cv-interview",
+    "career-roadmap"
+  ]
+}
