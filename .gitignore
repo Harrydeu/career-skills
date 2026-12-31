@@ -1,0 +1,20 @@
+# Never commit actual personal data
+private/
+profiles/private/
+profile.local.json
+*.local.json
+resumes/
+applications/
+exports/
+outputs/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.DS_Store
+Thumbs.db

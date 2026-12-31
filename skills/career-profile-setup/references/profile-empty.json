@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "profile_label": null,
+  "background": {
+    "industries": [],
+    "education": [],
+    "experience": [],
+    "skills": [],
+    "career_stage": null
+  },
+  "targets": {
+    "industries": [],
+    "roles": [],
+    "employers": [],
+    "locations": [],
+    "employment_types": [],
+    "work_arrangements": [],
+    "seniority": [],
+    "excluded_roles": [],
+    "excluded_industries": []
+  },
+  "preferences": {
+    "salary": {
+      "currency": null,
+      "period": null,
+      "basis": null,
+      "min": null,
+      "max": null,
+      "minimum_is_hard": false
+    },
+    "commute_max_minutes": null,
+    "travel": null,
+    "schedule": null,
+    "employer_types": [],
+    "languages": [],
+    "custom": []
+  },
+  "learning": {
+    "weekly_hours": null,
+    "budget": null,
+    "budget_currency": null,
+    "horizon": null,
+    "preferred_languages": []
+  },
+  "scoring": {
+    "fit_weights": {
+      "domain_experience": 20,
+      "role_responsibilities": 30,
+      "technical_skills": 25,
+      "education_credentials": 10,
+      "transferable_skills": 15
+    },
+    "preference_weights": {
+      "compensation": 20,
+      "career_growth": 25,
+      "role_interest": 20,
+      "work_life": 15,
+      "employer": 10,
+      "location": 10
+    }
+  },
+  "enabled_modules": [
+    "career-job-search",
+    "career-job-matching",
+    "career-company-research",
+    "career-skill-gap",
+    "career-cv-interview",
+    "career-roadmap"
+  ]
+}
