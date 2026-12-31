@@ -2,10 +2,10 @@
 
 Connect this public repository to an AI that can read it, or upload the required Skill files. Then paste:
 
-> 请阅读这个职业发展 Skill 库的 AGENTS.md 和 skills/career-profile-setup/SKILL.md。我是第一次使用，请通过聊天中的可填写表单（如果支持）或分步骤提问，引导我自定义职业档案。允许跳过问题、自定义行业和岗位、设置薪资与工作条件、调整评分权重，最后让我确认。不要把我的个人资料提交到公开仓库。以后根据我的自然语言需求选择相应 Skill。
+> 请阅读这个职业发展 Skill 库的 AGENTS.md 和 skills/career-profile-setup/SKILL.md。我是第一次使用，请优先通过聊天中的可点击表单引导我填写；如果不能生成完整表单但支持交互式选项，请直接调用可点击选项来问我；只有两种能力都没有时，才逐个给出数字选项并明确告知我当前界面的限制。自由文本仅用于自定义内容及经历。允许跳过问题、自定义行业和岗位、设置薪资与工作条件、调整评分权重，最后让我确认。不要把我的个人资料提交到公开仓库。以后根据我的自然语言需求选择相应 Skill。
 
 English:
-> Read AGENTS.md and skills/career-profile-setup/SKILL.md. Guide me through a customizable career profile using a native chat form if supported, otherwise conversational questions. Allow skips, custom roles and industries, salary and work preferences, adjustable weights and module choices. Show a summary for confirmation. Never commit my personal data to the public repository. Route future requests by intent.
+> Read AGENTS.md and skills/career-profile-setup/SKILL.md. Guide me through a customizable career profile using native clickable chat forms or structured selectable questions whenever available; only if neither exists, disclose the limitation and ask one short numbered question at a time. Allow skips, custom roles and industries, salary and work preferences, adjustable weights and module choices. Show a summary for confirmation. Never commit my personal data to the public repository. Route future requests by intent.
 
 Then ask naturally: "Show my settings", "Change my preferred location", "Find jobs", "Analyze this JD", "Help me prepare for an interview", "Review this week".
 

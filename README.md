@@ -2,13 +2,13 @@
 
 A customizable, industry-neutral AI Skill Library for job search, career development and personal growth across industries.
 
-**Version: v0.1.0-static** · Public, chat-first, privacy-aware. Seven modular skills, portable profile configuration, and deterministic two-axis job scoring. No hosted form, global Skill installation, live job feed or automation is included.
+**Version: v0.1.1-static** · Public, chat-first, privacy-aware. Seven modular skills, portable profile configuration, and deterministic two-axis job scoring. No hosted form, global Skill installation, live job feed or automation is included.
 
 ## Quick start / 开始使用
 
 1. In a repository-aware AI, open this repository; otherwise provide the relevant Skill folders and references via the AI's supported file/prompt mechanism.
 2. Read [START_HERE.md](START_HERE.md) and paste its first-use prompt.
-3. Tell the AI: "创建我的职业档案" / "Set up my career profile." Configure via a native chat form if the platform supports one, or answer short conversational questions.
+3. Tell the AI: "创建我的职业档案" / "Set up my career profile." Configure via a native chat form or interactive choice controls if the platform supports them; if neither is available, use short numbered questions.
 4. Review and confirm. Keep your real data private; export only to a private destination if you choose.
 5. Then talk naturally: "帮我找工作", "分析这个JD", "改一下我的期望薪资", "帮我准备面试", "安排这周学习".
 
