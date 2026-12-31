@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f7f5">
+<meta name="description" content="免费、跨行业的职业档案配置器。点击填写，生成自己的 AI 职业助理配置。">
+<title>Career Skills Studio · 职业档案配置器</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="profile-data.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="top"><div class="top-inner"><div class="brand"><span class="brand-mark" aria-hidden="true">CS</span><span>Career Skills<span class="subtitle">个人职业助理</span></span></div><div class="top-actions"><button id="import-btn" class="quiet" type="button">导入档案</button><a class="github" href="https://github.com/Harrydeu/career-skills" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div><input type="file" id="import-file" accept=".json,application/json" hidden></div></header>
+<main class="shell">
+<section class="hero"><div><p class="eyebrow">职业发展配置器</p><h1>让 AI 更懂你的职业选择</h1><p>填写自己的目标、能力和偏好，生成专属职业档案。无需注册，适用任何行业。</p></div><div class="privacy"><span aria-hidden="true">◈</span> 本页不发送或保存个人资料 <span class="privacy-note">导入、填写和导出在当前浏览器内完成</span></div></section>
+<section id="wizard" class="wizard" aria-label="职业档案配置">
+<aside class="sidebar"><div class="sidebar-head"><span>填写进度</span><span id="step-count" class="step-count"></span></div><nav id="steps" class="steps" aria-label="配置步骤"></nav><div class="side-bottom"><p>填写任何一项都可以跳过。需要时再补充。</p><button id="reset-btn" class="quiet reset" type="button">清空重新填写</button></div></aside>
+<div class="content"><div id="mode" class="mode" aria-label="填写模式"></div><div id="panel"></div><div id="status" class="status" role="status" aria-live="polite"></div><div id="errors" class="errors" role="alert" hidden></div><div id="nav" class="nav"></div></div>
+</section>
+<footer><span>Career Skills Studio · 免费 · 公开项目</span><a href="https://github.com/Harrydeu/career-skills/blob/main/START_HERE.md" target="_blank" rel="noopener noreferrer">使用说明</a><span>分享的是项目，个人档案只在你明确导出或复制时离开本页。</span></footer>
+</main>
+</body></html>

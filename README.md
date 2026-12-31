@@ -2,7 +2,15 @@
 
 A customizable, industry-neutral AI Skill Library for job search, career development and personal growth across industries.
 
-**Version: v0.1.1-static** · Public, chat-first, privacy-aware. Seven modular skills, portable profile configuration, and deterministic two-axis job scoring. No hosted form, global Skill installation, live job feed or automation is included.
+**Version: v0.2.0-static** · Public, chat-first, privacy-aware. Seven modular skills, portable profile configuration, and deterministic two-axis job scoring. Includes a stand-alone browser profile configurator (GitHub Pages deployment optional). No global Skill installation, live job feed or automation is included.
+
+## Browser studio / 网页档案配置器
+
+- [配置器源文件](docs/index.html) · [分享与部署指南](SHARE.md)
+- 点击填写快速或详细档案、自由添加行业和岗位、设置薪资和硬性条件、调整评分权重。
+- 一键复制包含私人档案的 AI 指令，或下载 JSON；之后可导入继续编辑。
+- 无需账户、无 API、无第三方脚本、无浏览器持久存储。本页本身不上传填写内容，关闭页面前请主动导出。
+- 若仓库已启用 GitHub Pages，打开 [配置器](https://harrydeu.github.io/career-skills/)；否则下载仓库解压后用浏览器打开 docs/index.html 即可。
 
 ## Quick start / 开始使用
 
